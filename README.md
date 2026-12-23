@@ -11,9 +11,9 @@ A structured collection of Data Structures, Algorithms, and Object-Oriented Prog
 - *Foundational Recursion:* [towerofhanoi.java](towerofhanoi.java), [poweroptimised.java](poweroptimised.java), [firstoccurenceofelementusingrecursion.java](firstoccurenceofelementusingrecursion.java), [lastoccurencerecursion.java](lastoccurencerecursion.java), [minofarrayusingrecursion.java](minofarrayusingrecursion.java), [recursionmax.java](recursionmax.java)
 
 ## 2. Hashing & Sliding Window
-- *Design & Cache:* [LRUcache.java](LRUcache.java)
+- *Design & Cache:* [snapshotarray.java](snapshotarray.java) *(New)*, [LRUcache.java](LRUcache.java)
 - *Subarray & Window Problems:* [longestsubarraywithequalfreq.java](longestsubarraywithequalfreq.java), [minWindowSubstring.java](minWindowSubstring.java), [SmallestSubstring.java](SmallestSubstring.java), [subarraysumequalstok.java](subarraysumequalstok.java), [subarraysumdivisblebyk.java](subarraysumdivisblebyk.java), [distinctwindow.java](distinctwindow.java), [distinctcharsubstring.java](distinctcharsubstring.java)
-- *String & Array Hashing:* [lastrain.java](lastrain.java) *(New)*, [rabbitsinforest.java](rabbitsinforest.java) *(New)*, [groupanagrams.java](groupanagrams.java), [validanagram.java](validanagram.java), [hashing.java](hashing.java), [miniumpenalty.java](miniumpenalty.java)
+- *String & Array Hashing:* [lastrain.java](lastrain.java), [rabbitsinforest.java](rabbitsinforest.java), [groupanagrams.java](groupanagrams.java), [validanagram.java](validanagram.java), [hashing.java](hashing.java), [miniumpenalty.java](miniumpenalty.java)
 
 ## 3. Binary Search (Standard & Answer Space)
 - *Binary Search on Answer Space:* [aggressivecows13.java](aggressivecows13.java), [kokoeatingbananas.java](kokoeatingbananas.java), [minpageallocation.java](minpageallocation.java), [kevinandfruits.java](kevinandfruits.java)
@@ -29,12 +29,4 @@ A structured collection of Data Structures, Algorithms, and Object-Oriented Prog
 - *Sorting Algorithms:* [mergesort.java](mergesort.java), [quicksort.java](quicksort.java), [insertionsort.java](insertionsort.java)
 
 ## 6. Strings & Networking Logic
-- *String Manipulation:* [compressedStrings.java](compressedStrings.java), [palindromicstrings.java](palindromicstrings.java), [panagrams.java](panagrams.java), [allsubstringsofastring.java](allsubstringsofastring.java), [frequencyofeachcharacterinstring.java](frequencyofeachcharacterinstring.java), [stringbuilder.java](stringbuilder.java), [stringencoding.java](stringencoding.java)
-- *Validation & Parsing:* [validipaddress.java](validipaddress.java), [shufflestring.java](shufflestring.java), [wordfromakeyboard.java](wordfromakeyboard.java)
-
-## 7. Object-Oriented Programming (OOP) & Java Basics
-- *OOP Pillars:* [oops.java](oops.java), [oops2.java](oops2.java), [inheritance.java](inheritance.java), [polymorphism.java](polymorphism.java), [statickeyword.java](statickeyword.java), [bank.java](bank.java)
-- *Patterns & Number Problems:* [diamond_pattern.java](diamond_pattern.java), [numberrotation.java](numberrotation.java), [reverseano.java](reverseano.java), [modulooperation.java](modulooperation.java), [directionfindtheway.java](directionfindtheway.java)
-
-## How to Run
-1. Clone the repository: `git clone https://github.com/ag22042008/java-DataStructures-coding-files.git`
+- *String Manipulation:* [compressedStrings.java](compressedStrings.java), [palindromicstrings.java](palindromicstrings.java), [panagrams.java](panagrams.java), [allsubstringsofastring.java](allsubstringsofastring.java), [frequencyofeachcharacterinstring.java](frequencyofeachcharacterinstring.java), [stringbuilder.java](stringbuilder.java
