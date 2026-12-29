@@ -1,4 +1,4 @@
-]# Java Data Structures & Algorithms (DSA)
+# Java Data Structures & Algorithms (DSA)
 
 A structured collection of Data Structures, Algorithms, and Object-Oriented Programming (OOP) solutions implemented in Java. This repository serves as a personal reference and practice archive covering core computer science concepts, classic coding interview problems, and algorithmic problem-solving patterns.
 
