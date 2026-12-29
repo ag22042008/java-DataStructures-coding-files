@@ -32,4 +32,9 @@ A structured collection of Data Structures, Algorithms, and Object-Oriented Prog
 - *Sorting Algorithms:* [mergesort.java](mergesort.java), [quicksort.java](quicksort.java), [insertionsort.java](insertionsort.java)
 
 ### 7. Strings & Networking Logic
-- *String Manipulation:* [compressedStrings.java](compressedStrings.java), [palindromicstrings.java](palindromicstrings.java), [panagrams.java](panagrams.java), [allsubstringsofastring.java](allsubstringsofastring.java), [frequencyofeachcharacterinstring.java](frequencyofeachcharacterinstring.java), [stringbuilder.java](stringbuilder.java), [stringencoding.java](stringencoding.java), [shufflestring.java](shufflestring.java), [splittting_a_string.java](splittting
+- *String Manipulation:* [compressedStrings.java](compressedStrings.java), [palindromicstrings.java](palindromicstrings.java), [panagrams.java](panagrams.java), [allsubstringsofastring.java](allsubstringsofastring.java), [frequencyofeachcharacterinstring.java](frequencyofeachcharacterinstring.java), [stringbuilder.java](stringbuilder.java), [stringencoding.java](stringencoding.java), [shufflestring.java](shufflestring.java), [splittting_a_string.java](splittting_a_string.java), [wordfromakeyboard.java](wordfromakeyboard.java), [strings.java](strings.java), [stringsreplace.java](stringsreplace.java)
+- *Networking & Validation:* [validipaddress.java](validipaddress.java)
+
+### 8. Object-Oriented Programming (OOP) & Core Java
+- *OOP Concepts:* [oops.java](oops.java), [oops2.java](oops2.java), [inheritance.java](inheritance.java), [polymorphism.java](polymorphism.java), [statickeyword.java](statickeyword.java), [bank.java](bank.java)
+- *Math, Patterns & Basics:* [modulooperation.java](modulooperation.java), [numberrotation.java](numberrotation.java), [reverseano.java](reverseano.java), [diamond_pattern.java](diamond_pattern.java), [directionfindtheway.java](directionfindtheway.java)
