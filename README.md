@@ -4,8 +4,8 @@ A structured collection of Data Structures, Algorithms, and Object-Oriented Prog
 
 ## Topics & Key Implementations
 
-### 1. Stacks *(New)*
-- *Implementation & Monotonic Stack:* [stackimplementation.java](stackimplementation.java), [nextgreaterelementatright.java](nextgreaterelementatright.java)
+### 1. Stacks **(New)**
+- *Implementation & Monotonic Stack:* [stackimplementation.java](stackimplementation.java), [nextgreaterelementatright.java](nextgreaterelementatright.java), [nextgreaterelementatright2.java](nextgreaterelementatright2.java)
 
 ### 2. Recursion & Backtracking
 - *Grid & Pathfinding:* [Mazesolverecursion.java](Mazesolverecursion.java), [mazepaths.java](mazepaths.java), [floodfillalgo.java](floodfillalgo.java)
@@ -27,14 +27,4 @@ A structured collection of Data Structures, Algorithms, and Object-Oriented Prog
 - *Two-Pointer & Structural Problems:* [cycleinalinkedlist.java](cycleinalinkedlist.java), [intersectionoflinkedlist.java](intersectionoflinkedlist.java), [mergesortedll.java](mergesortedll.java), [addtwolinkedlist.java](addtwolinkedlist.java), [removeduplicatesfromalinkedlist.java](removeduplicatesfromalinkedlist.java)
 
 ### 6. Arrays, Matrices & Sorting
-- *2D Matrices:* [spiralmatrix.java](spiralmatrix.java), [spiraltraversalofmatrix.java](spiraltraversalofmatrix.java), [boundarytraversalof2dmatrix.java](boundarytraversalof2dmatrix.java), [major_diagonal.java](major_diagonal.java), [twodarray.java](twodarray.java)
-- *Array Manipulation:* [foursum.java](foursum.java), [palindromearray.java](palindromearray.java), [arraysubtraction.java](arraysubtraction.java), [maximaminima.java](maximaminima.java), [Arraylist.java](Arraylist.java)
-- *Sorting Algorithms:* [mergesort.java](mergesort.java), [quicksort.java](quicksort.java), [insertionsort.java](insertionsort.java)
-
-### 7. Strings & Networking Logic
-- *String Manipulation:* [compressedStrings.java](compressedStrings.java), [palindromicstrings.java](palindromicstrings.java), [panagrams.java](panagrams.java), [allsubstringsofastring.java](allsubstringsofastring.java), [frequencyofeachcharacterinstring.java](frequencyofeachcharacterinstring.java), [stringbuilder.java](stringbuilder.java), [stringencoding.java](stringencoding.java), [shufflestring.java](shufflestring.java), [splittting_a_string.java](splittting_a_string.java), [wordfromakeyboard.java](wordfromakeyboard.java), [strings.java](strings.java), [stringsreplace.java](stringsreplace.java)
-- *Networking & Validation:* [validipaddress.java](validipaddress.java)
-
-### 8. Object-Oriented Programming (OOP) & Core Java
-- *OOP Concepts:* [oops.java](oops.java), [oops2.java](oops2.java), [inheritance.java](inheritance.java), [polymorphism.java](polymorphism.java), [statickeyword.java](statickeyword.java), [bank.java](bank.java)
-- *Math, Patterns & Basics:* [modulooperation.java](modulooperation.java), [numberrotation.java](numberrotation.java), [reverseano.java](reverseano.java), [diamond_pattern.java](diamond_pattern.java), [directionfindtheway.java](directionfindtheway.java)
+- *2D Matrices:* [spiralmatrix.java](spiralmatrix.java), [spiraltraversalofmatrix.java](spiraltraversalofmatrix.java), [boundarytraversalof2dmatrix.java](boundarytraversalof2dmatrix.java),
